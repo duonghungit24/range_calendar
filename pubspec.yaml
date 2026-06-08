@@ -1,0 +1,23 @@
+name: range_calendar
+description: >-
+  Zero-dependency, fully themeable Flutter date-range and month-range pickers
+  rendered as polished bottom sheets. No table_calendar, no screenutil, no intl
+  setup required.
+version: 0.1.0
+publish_to: none
+repository: https://github.com/duonghungit24/range_calendar
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
